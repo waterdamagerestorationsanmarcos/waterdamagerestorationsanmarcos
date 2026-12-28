@@ -24,3 +24,11 @@ These tips follow advice from the EPA, CDC and FEMA.
 ## Get help
 
 Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https://waterdamagerestorationsanmarcos.com)
+
+## Follow us
+
+- [Facebook](https://www.facebook.com/waterdamagerestorationsanmarcos)
+- [Instagram](https://www.instagram.com/waterrestorationsanmarcos)
+- [Pinterest](https://www.pinterest.com/waterrestorationsanmarcostx)
+- [Bluesky](https://bsky.app/profile/wdrsanmarcostx.bsky.social)
+- [Medium](https://medium.com/@waterrestorationsanmarcos)
