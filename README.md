@@ -1,6 +1,19 @@
-# What to do when your house gets wet
+# Water Damage Restoration San Marcos, TX
 
-Plain home safety advice for San Marcos and Hays County, Texas, from Water Damage Restoration San Marcos, TX.
+24/7 water damage restoration in San Marcos, Texas. Call (512) 778-8417, day or night.
+
+**What we do**
+
+- Water extraction and structural drying
+- Burst pipe and flood damage cleanup
+- Sewage cleanup
+- Mold remediation
+- Storm damage restoration
+- Commercial water damage restoration
+
+**Where we work**
+
+San Marcos, Kyle, Buda, New Braunfels, Wimberley, Lockhart, Martindale, Luling, Seguin and Canyon Lake.
 
 ## The first ten minutes after a pipe bursts
 
@@ -32,3 +45,9 @@ Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https:
 - [Pinterest](https://www.pinterest.com/waterrestorationsanmarcostx)
 - [Bluesky](https://bsky.app/profile/wdrsanmarcostx.bsky.social)
 - [Medium](https://medium.com/@waterrestorationsanmarcos)
+- [Threads](https://www.threads.com/@waterrestorationsanmarcos)
+- [YouTube](https://www.youtube.com/channel/UCZavlEDe0km_0bys-KuRN-Q)
+- [Vimeo](https://vimeo.com/1258525959)
+- [Tumblr](https://www.tumblr.com/waterdamagerestorationsanmarcos)
+- [Blogger](https://waterdamagerestorationsanmarcos.blogspot.com)
+- [Dailymotion](https://www.dailymotion.com/waterrestorationsanmarcos)
