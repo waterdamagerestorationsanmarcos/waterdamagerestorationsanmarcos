@@ -40,6 +40,10 @@ These tips follow advice from the EPA, CDC and FEMA.
 - [The same checklist as a board you can copy](https://trello.com/b/neMeMJDX/home-flood-checklist-for-san-marcos-texas)
 - [Map of the towns we serve](https://www.google.com/maps/d/viewer?mid=1DaBnkI-JiMmYQhzGqPrLPRDbQMFP8tU)
 
+## Help by service and town
+
+Short pages for one problem or one town, such as a burst pipe, a slab leak, Kyle or New Braunfels. [See all 24 pages](https://waterdamagerestorationsanmarcos.github.io/)
+
 ## Get help
 
 Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https://waterdamagerestorationsanmarcos.com)
@@ -61,3 +65,5 @@ Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https:
 - [WordPress](https://waterdamagerestorationsanmarcos.wordpress.com)
 - [Issuu](https://issuu.com/waterrestorationsanmarcos)
 - [Linktree](https://linktr.ee/waterrestorationsanmarcos)
+- [Gravatar](https://gravatar.com/waterdamageresturation)
+- [About.me](https://about.me/waterrestorationsanmarcos)
