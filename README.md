@@ -38,6 +38,8 @@ These tips follow advice from the EPA, CDC and FEMA.
 
 - [Home flood checklist, a ten page booklet](https://issuu.com/waterrestorationsanmarcos/docs/home_flood_checklist_for_san_marcos_texas)
 - [The same checklist as a board you can copy](https://trello.com/b/neMeMJDX/home-flood-checklist-for-san-marcos-texas)
+- [Water damage claim kit, how to use it](https://sites.google.com/view/san-marcos-water-damage-kit)
+- [The claim kit as a Google Sheet you can copy](https://docs.google.com/spreadsheets/d/1ceLDWirkh6dqt1g5grTiq3dCqaN2AdUQlFmrkA7yyKs/edit?usp=sharing)
 - [Map of the towns we serve](https://www.google.com/maps/d/viewer?mid=1DaBnkI-JiMmYQhzGqPrLPRDbQMFP8tU)
 
 ## Help by service and town
