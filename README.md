@@ -34,6 +34,12 @@ San Marcos, Kyle, Buda, New Braunfels, Wimberley, Lockhart, Martindale, Luling, 
 
 These tips follow advice from the EPA, CDC and FEMA.
 
+## Free to use
+
+- [Home flood checklist, a ten page booklet](https://issuu.com/waterrestorationsanmarcos/docs/home_flood_checklist_for_san_marcos_texas)
+- [The same checklist as a board you can copy](https://trello.com/b/neMeMJDX/home-flood-checklist-for-san-marcos-texas)
+- [Map of the towns we serve](https://www.google.com/maps/d/viewer?mid=1DaBnkI-JiMmYQhzGqPrLPRDbQMFP8tU)
+
 ## Get help
 
 Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https://waterdamagerestorationsanmarcos.com)
@@ -51,3 +57,7 @@ Call (512) 778-8417 or read more at [waterdamagerestorationsanmarcos.com](https:
 - [Tumblr](https://www.tumblr.com/waterdamagerestorationsanmarcos)
 - [Blogger](https://waterdamagerestorationsanmarcos.blogspot.com)
 - [Dailymotion](https://www.dailymotion.com/waterrestorationsanmarcos)
+- [LinkedIn](https://www.linkedin.com/company/waterrestorationsanmarcos)
+- [WordPress](https://waterdamagerestorationsanmarcos.wordpress.com)
+- [Issuu](https://issuu.com/waterrestorationsanmarcos)
+- [Linktree](https://linktr.ee/waterrestorationsanmarcos)
