@@ -43,6 +43,7 @@ These tips follow advice from the EPA, CDC and FEMA.
 - [Cost calculator sheet](https://sites.google.com/view/water-damage-san-marcos-tx/costs)
 - [The Renter's Leak Notebook, with the letter to your landlord and a log to fill in](https://water-damage-san-marcos.notion.site/The-Renter-s-Leak-Notebook-for-San-Marcos-TX-449d74b537da800681fbc94dc48e1d00)
 - [Freeze Night Plan for San Marcos homes](https://waterdamagerestura.wixsite.com/freeze-night-plan)
+- [Keep, Clean or Toss After a Flood, room by room](https://water-damage-san-marcos.my.canva.site/keep-clean-or-toss)
 - [Map of the towns we serve](https://www.google.com/maps/d/viewer?mid=1DaBnkI-JiMmYQhzGqPrLPRDbQMFP8tU)
 
 ## Help by service and town
